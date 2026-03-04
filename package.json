@@ -1,0 +1,26 @@
+{
+  "name": "tp_bonus-mqtt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmoyaerts/tp_bonus-MQTT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mmoyaerts/tp_bonus-MQTT/issues"
+  },
+  "homepage": "https://github.com/mmoyaerts/tp_bonus-MQTT#readme",
+  "dependencies": {
+    "mqtt": "^5.15.0",
+    "pg": "^8.19.0"
+  }
+}

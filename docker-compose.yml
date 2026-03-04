@@ -1,0 +1,29 @@
+
+services:
+
+  postgres:
+    image: timescale/timescaledb:latest-pg16
+    container_name: postgres_container
+
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: posture
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres18_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  mqtt:
+    image: eclipse-mosquitto
+    container_name: mqtt_broker
+
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+
+volumes:
+  postgres18_data:
